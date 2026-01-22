@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Agu+Display&family=Arimo:ital,wght@0,400..700;1,400..700&family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Dancing+Script:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Jersey+15&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Karla:ital,wght@0,200..800;1,200..800&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Major+Mono+Display&family=Marcellus+SC&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Oswald:wght@200..700&family=PT+Sans+Narrow:wght@400;700&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Pacifico&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik&family=Salsa&family=Sora:wght@100..800&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Agu+Display&family=Arimo:ital,wght@0,400..700;1,400..700&family=Bebas+Neue&family=Cormorant+Upright:wght@300;400;500;600;700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Dancing+Script:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Jersey+15&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Karla:ital,wght@0,200..800;1,200..800&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Major+Mono+Display&family=Marcellus+SC&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Oswald:wght@200..700&family=PT+Sans+Narrow:wght@400;700&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Pacifico&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik&family=Salsa&family=Sora:wght@100..800&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --first-color: #10992f;
+    /* Background color */
+    --bg-color-one: #3E4459;
+    --bg-color-two: #1B2B40;
+    --bg-color-three: #516073;
+    --bg-color-four: #7B838C;
+    --bg-color-five: #A6A29F;
+    --bg-color-header: #8F797E;
+
+    /* Font family */
+    --font-family-one: "Marcellus SC", sans-serif;
+    --font-family-two: "Cormorant Upright", italic, sans-serif;
+}
+
+.encabezado_box{
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    padding: 20px 10px;
+    background-color: var(--bg-color-header);
+    font-family: var(--font-family-one);
+    text-align: center;
+
+    & ul{
+        list-style-type: none;
+    }
+
+    & li{
+        display: inline;
+        margin: 10px;
+    }
+
+    & a{
+        text-decoration: none;
+        color: #FFE3CC;
+    }
+}
+
+.container_first{
+    height: 400px;
+    width: 100%;
+    font-family: var(--font-family-two);
+    background-color: var(--bg-color-two);
+    padding: 14px 23px 20px;
+    color: var(--bg-color-five);
+
+    & h2{
+        font-family: var(--font-family-one);
+        font-size: 2.8em;
+        color: var(--bg-color-four)
+    }
+
+    & p{
+        font-size: 1.8em;
+    }
+}
+
+.container_second{
+    height: 450px;
+    width: 100%;
+    padding: 20px 15px;
+    background-color: var(--bg-color-four);
+    font-family: var(--font-family-two);
+    text-align: center;
+    border-top-style: inset;
+    border-top-width: 30px;
+    color: var(--bg-color-one);
+
+    & h2{
+        font-size: 2em;
+        font-family: var(--font-family-one);
+        color: var(--bg-color-two);
+    }
+    & p{
+        font-size: 1.5em;
+    }
+}
