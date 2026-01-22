@@ -25,7 +25,7 @@
 
 .encabezado_box{
     position: sticky;
-    top: 0;
+    top: 0; 
     z-index: 2;
     padding: 20px 10px;
     background-color: var(--bg-color-header);
@@ -48,7 +48,8 @@
 }
 
 .container_first{
-    height: 400px;
+    /* Propiedades Lógicas inline-block */
+    block-size: 400px;
     width: 100%;
     font-family: var(--font-family-two);
     background-color: var(--bg-color-two);
@@ -73,8 +74,8 @@
     background-color: var(--bg-color-four);
     font-family: var(--font-family-two);
     text-align: center;
-    border-top-style: inset;
-    border-top-width: 30px;
+    /* Border start y end en dirección Block */
+    border-block: 30px solid var(--bg-color-three);
     color: var(--bg-color-one);
 
     & h2{
@@ -84,5 +85,45 @@
     }
     & p{
         font-size: 1.5em;
+    }
+}
+
+.container_threeth{
+    inline-size: 100%;
+    min-block-size: 490px;
+    text-align: center;
+    /* Eje Y Dirección en Bloque */
+    padding-block: 20px;
+    /* Dirección en Línea */
+    padding-inline: 25px;
+    font-family: var(--font-family-two);
+
+    & .description_city{
+        padding-block-end: 20px;
+    }
+    & h2{
+        font-size: 2.4em;
+        font-family: var(--font-family-one);
+        color: #734136;
+    }
+    & p{
+        font-size: 1.6em;
+    }
+
+    & .landscape_city{
+        background-image: url(../img/pexels-walcouyi-4148187.jpg);
+        block-size: 50vh;
+        inline-size: 50%;
+        margin: 0 auto;
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+
+        & h3{
+            color: #fff;
+            font-size: 3em;
+            text-align: center;
+            padding-block-start: 40px;
+        }
     }
 }
